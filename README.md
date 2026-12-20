@@ -2,9 +2,12 @@
 
 <div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:052e16,30:166534,65:22c55e,100:a3e635&height=230&section=header&text=AgriIntel&fontSize=75&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Intelligence%20for%20a%20Smarter%20Agricultural%20Future&descAlignY=60&descSize=17" width="100%"/>🌱 Empowering Agriculture Through Intelligence & Innovation
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=900&color=4ADE80&center=true&vCenter=true&width=650&lines=Smart+Farming.+Smarter+Decisions.;Weather+Intelligence+%7C+Market+Insights;Technology+for+Sustainable+Agriculture;Building+a+Better+Future+for+Farmers." alt="Typing SVG"/><br/>"SIH" (https://img.shields.io/badge/Smart%20India%20Hackathon-Project-16a34a?style=for-the-badge&logo=leaflet&logoColor=white)
-"Domain" (https://img.shields.io/badge/Domain-Smart%20Agriculture-84cc16?style=for-the-badge)
-"Status" (https://img.shields.io/badge/Status-Development-facc15?style=for-the-badge)
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=900&color=4ADE80&center=true&vCenter=true&width=650&lines=Smart+Farming.+Smarter+Decisions.;Weather+Intelligence+%7C+Market+Insights;Technology+for+Sustainable+Agriculture;Building+a+Better+Future+for+Farmers." alt="Typing SVG"/><br/>
+<p align="center">
+  <img src="https://img.shields.io/badge/SIH-Smart%20India%20Hackathon-16a34a?style=for-the-badge&logo=leaflet&logoColor=white" />
+  <img src="https://img.shields.io/badge/Domain-Smart%20Agriculture-84cc16?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Status-Development-facc15?style=for-the-badge" />
+</p>
 
 </div>---
 
