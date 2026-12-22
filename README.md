@@ -139,7 +139,7 @@ AgriIntel aims to contribute towards:
 Built with passion, collaboration and innovation as part of the Smart India Hackathon (SIH).
 
 Contributor| Role
-Team Member 1| To be updated
+Team Member 1| Shiva sinha
 Team Member 2| To be updated
 Team Member 3| To be updated
 Team Member 4| To be updated
